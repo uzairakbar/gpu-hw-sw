@@ -1,6 +1,6 @@
 # GPU Hardware and Software
 
-My projects for the Georgia Tech class CS 8803: GPU Hardware and Software (Fall 2024).
+My projects for the Georgia Tech class [CS 8803](https://omscs.gatech.edu/sites/default/files/documents/2024/Syllabi-CS%208803%20O21%202024-1.pdf): GPU Hardware and Software (Fall 2024).
 
 ## Projects
 
