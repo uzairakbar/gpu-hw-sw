@@ -1,21 +1,15 @@
 # GPU Hardware and Software
 
-My project work for the Georgia Tech class CS 8803: GPU Hardware and Software (Fall 2024). The class goes from writing CUDA down to how a GPU schedules and executes it, and the projects follow the same path.
+My projects for the Georgia Tech class CS 8803: GPU Hardware and Software (Fall 2024).
 
 ## Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [Bitonic Sort](bitonic-sort) | Parallel integer sort tuned with Nsight Compute. Around 490M elements/s on an L40S, 70 - 80x over `std::sort`. | CUDA, C++ |
-| [Warp Scheduling](warp-scheduling) | Greedy Then Oldest and Cache-Conscious Wavefront Scheduling in a cycle level GPU simulator. | C++ |
-| [Tensor Cores](tensor-cores) | Execution buffer, tensor latency and register dependency model for compute and tensor instructions in the same simulator. | C++ |
-| [Branch Divergence](branch-divergence) | Static analysis over SASS that flags branches which can split a warp. | Python |
-
-Each folder has its own README with the approach and the results.
-
-## What is in here
-
-Only the parts I wrote, plus write-ups of the results. The simulator, the SASS lifter, the traces and the assignment handouts belong to the class, so they are not in this repo. That means the C++ and CUDA sources are excerpts and do not build on their own.
+| Project | Description | Stack | Course repo |
+| --- | --- | --- | --- |
+| [Bitonic Sort](bitonic-sort) | Sorting 10M integers on the GPU, about 490M elements/s on an L40S | CUDA, C++ | |
+| [Warp Scheduling](warp-scheduling) | GTO and CCWS warp schedulers in a GPU simulator | C++ | [CS8803_Proj3_frame](https://github.gatech.edu/hkim358/CS8803_Proj3_frame) |
+| [Tensor Cores](tensor-cores) | Tensor core model in the same simulator | C++ | [CS8803GPU_Proj4_frame](https://github.gatech.edu/hkim358/CS8803GPU_Proj4_frame/tree/master) |
+| [Branch Divergence](branch-divergence) | Finds branches in SASS that can split a warp | Python | [CS8803_GPU_prj5](https://github.gatech.edu/hkim358/CS8803_GPU_prj5/tree/main) |
 
 ## Acknowledgements
 
